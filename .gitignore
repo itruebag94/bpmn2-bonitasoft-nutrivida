@@ -1,0 +1,8 @@
+# Archivos de sistema y basura de escritorio
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales o de bloqueo de editores
+*.tmp
+*.bak
